@@ -1,5 +1,8 @@
 # Tile Blending Comparison for CT Sinogram Inpainting
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18519787.svg)](https://doi.org/10.5281/zenodo.18519787)
+
 Companion repository for the tile blending analysis in DeepFill v2-based CT sinogram inpainting. Compares **Gaussian weighted averaging** vs **nearest-neighbor (priority selection)** blending strategies for merging overlapping infilled tiles.
 
 The central question: does Gaussian blending's noise-averaging in overlap regions meaningfully affect reconstruction quality, or does priority selection (no averaging) preserve the model's true noise characteristics without penalty?
