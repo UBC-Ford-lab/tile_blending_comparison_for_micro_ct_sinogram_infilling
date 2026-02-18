@@ -17,9 +17,6 @@ Outputs include:
 - Mean, std, min, max statistics with uncertainty quantification
 - Per-slice metric arrays for detailed analysis
 - Summary text file with all results
-
-Author: Claude (Anthropic)
-Date: 2025-12-12
 """
 
 import argparse

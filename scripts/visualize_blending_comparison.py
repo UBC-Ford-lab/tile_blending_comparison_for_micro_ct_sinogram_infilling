@@ -10,9 +10,6 @@ Uses two vertically adjacent ground truth tiles to show:
 2. Merged results with both methods
 3. Weight/priority maps
 4. Residual map (difference as fraction of mean)
-
-Author: Claude (Anthropic)
-Date: 2024-12-02
 """
 
 import argparse
