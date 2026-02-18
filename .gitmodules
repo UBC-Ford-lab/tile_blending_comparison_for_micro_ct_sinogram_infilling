@@ -1,0 +1,3 @@
+[submodule "mupiu_net"]
+	path = mupiu_net
+	url = https://github.com/UBC-Ford-lab/muPIU-Net-microCT-sinogram-infilling-network.git
