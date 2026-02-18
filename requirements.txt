@@ -1,0 +1,2 @@
+-r mupiu_net/requirements.txt
+torchmetrics>=0.7.0
